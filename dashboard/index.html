@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serverless SIEM Dashboard</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="header-row">
+    <h1>Serverless SIEM Console</h1>
+    <button type="button" id="refresh-btn">Refresh Telemetry</button>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="label">Monitor Status</div><div class="value" id="status">Standby</div></div>
+    <div class="card"><div class="label">Flagged Scans</div><div class="value" id="threats">0</div></div>
+    <div class="card"><div class="label">Tracked Visitors</div><div class="value" id="visitors">0</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Timestamp</th><th>Hashed IP</th><th>User-Agent</th><th>Severity</th></tr>
+    </thead>
+    <tbody id="events-body">
+      <tr><td colspan="4">Awaiting backend connection...</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

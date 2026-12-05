@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume and cloud security portfolio for Paul Girard">
+  <title>Paul Girard | Cloud Security Engineer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Paul Girard</h1>
+      <p>Cloud Security Engineer</p>
+      <p>
+        <a href="mailto:girardpaul076@gmail.com">girardpaul076@gmail.com</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://github.com/girardpaul076-design/resume-hardened" target="_blank" rel="noopener noreferrer">GitHub Project</a>
+        <span aria-hidden="true"> | </span>
+        <a id="siem-link" href="#visitor-count">SIEM Dashboard</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Professional Summary</h2>
+      <p>
+        Cloud security and infrastructure practitioner focused on serverless AWS
+        architecture, least-privilege access, encrypted data storage, telemetry,
+        and defensive monitoring. Experienced in building security-focused
+        projects that combine infrastructure-as-code, API security, and
+        operational visibility.
+      </p>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <div class="section-block">
+        <p>
+          <strong>AWS:</strong> Lambda, API Gateway, DynamoDB, IAM, CloudFormation,
+          SAM, CloudWatch, Amplify, S3
+        </p>
+        <p>
+          <strong>Security:</strong> Threat detection, IP privacy, hashed identifiers,
+          CORS configuration, security headers, least-privilege IAM,
+          infrastructure monitoring
+        </p>
+        <p>
+          <strong>Development:</strong> Python, JavaScript, HTML, CSS, REST APIs,
+          Git, GitHub Actions
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="project-heading">
+      <h2 id="project-heading">Project Experience</h2>
+
+      <article class="section-block">
+        <div class="item-title">
+          <span>Hardened Cloud Resume and Serverless SIEM</span>
+          <span>2026</span>
+        </div>
+        <p class="sub-title">AWS, Python, JavaScript, CloudFormation, GitHub Actions</p>
+        <ul>
+          <li>Built a serverless AWS visitor-tracking API with Lambda, API Gateway, and DynamoDB.</li>
+          <li>Implemented origin-based CORS controls, security headers, and least-privilege IAM roles.</li>
+          <li>Created privacy-preserving threat telemetry using salted SHA-256 IP hashing.</li>
+          <li>Developed suspicious user-agent detection and a dashboard for recent security events.</li>
+          <li>Automated AWS packaging and deployment through a GitHub Actions workflow.</li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="counter" aria-live="polite">
+      Resume Visitors: <span id="visitor-count">Loading...</span>
+    </div>
+  </main>
+</body>
+</html>
